@@ -1,0 +1,22 @@
+{
+    "notosansjp": {
+        "normal": "C:\\laragon\\www\\PLANTILLAS EMI\\starter_backend\\storage\\fonts\/notosansjp_normal_d8fd52dff0ea0c3e2fb3c9e74cc83cf4",
+        "bold": "notosansjp_bold_aca855bd6b588b48108c82f0f8da08e0"
+    },
+    "notosans": {
+        "normal": "C:\\laragon\\www\\PLANTILLAS EMI\\starter_backend\\storage\\fonts\/notosans_normal_479eecbd6210fcd4dda6698d962f4dcd",
+        "bold": "notosans_bold_479eecbd6210fcd4dda6698d962f4dcd"
+    },
+    "notosansarabic": {
+        "normal": "C:\\laragon\\www\\PLANTILLAS EMI\\starter_backend\\storage\\fonts\/notosansarabic_normal_706118598710fbd7d08890903ddce00b",
+        "bold": "notosansarabic_bold_1a442517a57a612cd723c014ffc383cb"
+    },
+    "notosansbengali": {
+        "normal": "C:\\laragon\\www\\PLANTILLAS EMI\\starter_backend\\storage\\fonts\/notosansbengali_normal_5f3bc82f00becef7a053fd58c53679ea",
+        "bold": "notosansbengali_bold_d10ab06c32a0e963c02a0cd8b3d04cf5"
+    },
+    "notosanssc": {
+        "normal": "C:\\laragon\\www\\PLANTILLAS EMI\\starter_backend\\storage\\fonts\/notosanssc_normal_5feee64d8f3eb8d7b1e6b3d608911bc3",
+        "bold": "notosanssc_bold_6557f6d33618fd5f606a3bd2f28d16ff"
+    }
+}
